@@ -391,6 +391,4 @@ desktop.ini
 
 .codegpt
 .qodo
-.env
-.env.local
-.vscode/
+config.bat
